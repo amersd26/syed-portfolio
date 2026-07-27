@@ -77,14 +77,14 @@ export const education = [
     focus: 'MPC',
     school: 'OSM Junior College',
     location: 'Hyderabad, India',
-    year: '—'
+    year: '2018'
   },
   {
     degree: 'Secondary School Certificate',
     focus: 'General Education',
     school: "St Xavier's Grammar High School",
     location: 'Hyderabad, India',
-    year: '—'
+    year: '2016'
   }
 ];
 
