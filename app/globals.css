@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #050816;
+  --secondary: #0B1120;
+  --card: rgba(255,255,255,0.06);
+  --line: rgba(255,255,255,0.10);
+  --text: #ffffff;
+  --muted: #94A3B8;
+  --blue: #3B82F6;
+  --cyan: #06B6D4;
+  --purple: #8B5CF6;
+}
+
+/* ...rest of your CSS... */
